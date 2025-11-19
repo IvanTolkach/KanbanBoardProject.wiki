@@ -354,21 +354,21 @@ _Ответ:_
 
 _Тело запроса:_
 
-**`{**\
-**`  "email": "string",**\
-**`  "password": "string",**\
-**`  "fname": "string",**\
-**`  "sname": "string",**\
-**`  "lname": "string",**\
-**`  "position": "string"**\
-**`}**\
+**`{`**\
+**`  "email": "string",`**\
+**`  "password": "string",`**\
+**`  "fname": "string",`**\
+**`  "sname": "string",`**\
+**`  "lname": "string",`**\
+**`  "position": "string"`**\
+**`}`**\
 
 _Ответ:_
 
 * 200 OK:
-**`{**\
-**`  "token": "string"**\
-**`}**\
+**`{`**\
+**`  "token": "string"`**\
+**`}`**\
 
 * 400 Bad Request: Неверные данные.
 
@@ -376,16 +376,16 @@ _Ответ:_
 
 _Тело запроса:_
 
-**`{**\
-**`  "email": "string",**\
-**`  "password": "string"**\
-**`}**\
+**`{`**\
+**`  "email": "string",`**\
+**`  "password": "string"`**\
+**`}`**\
 
 _Ответ:_
 
 * 200 OK:
-**`{**\
-**`  "token": "string"**\
-**`}**\
+**`{`**\
+**`  "token": "string"`**\
+**`}`**\
 
 * 401 Unauthorized: Неверные данные для входа.
