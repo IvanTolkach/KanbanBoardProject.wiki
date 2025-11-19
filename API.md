@@ -347,3 +347,45 @@ _Ответ:_
 * 204 No Content: Успешное удаление.
 * 400 Bad Request: Неверные данные.
 * 404 Not Found: Файл не найден.
+
+**Аутентификация пользователей:**
+
+`POST /api/auth/sing-up` — Регистрация пользователя.
+
+_Тело запроса:_
+
+{
+  "email": "string",
+  "password": "string",
+  "fname": "string",
+  "sname": "string",
+  "lname": "string",
+  "position": "string"
+}
+
+_Ответ:_
+
+* 200 OK:
+{
+  "token": "string"
+}
+
+* 400 Bad Request: Неверные данные.
+
+`POST /api/auth/sing-in` — Авторизация пользователя.
+
+_Тело запроса:_
+
+{
+  "email": "string",
+  "password": "string"
+}
+
+_Ответ:_
+
+* 200 OK:
+{
+  "token": "string"
+}
+
+* 401 Unauthorized: Неверные данные для входа.
